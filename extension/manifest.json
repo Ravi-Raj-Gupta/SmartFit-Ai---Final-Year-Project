@@ -1,0 +1,9 @@
+{
+  "manifest_version": 3,
+  "name": "SmartFit AI",
+  "version": "1.0.0",
+  "description": "AI-powered virtual try-on, price comparison and product recommendations.",
+  "action": {
+    "default_popup": "popup.html"
+  }
+}

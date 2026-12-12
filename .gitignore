@@ -1,12 +1,42 @@
+
+# Node.js dependencies
 node_modules/
+
+# Build outputs
+dist/
+build/
+
+# Environment variables
 .env
 .env.*
 !.env.example
-__pycache__/
+
+# Python
 .venv/
 venv/
-dist/
-build/
+__pycache__/
+*.pyc
+
+# AI models and datasets
+*.pt
+*.pth
+*.onnx
+*.safetensors
+*.ckpt
+datasets/
+model-weights/
+
+# User uploads
+uploads/
+
+# Logs
+*.log
+logs/
+
+# Testing
+coverage/
+.pytest_cache/
+
+# OS files
 .DS_Store
 Thumbs.db
-*.log

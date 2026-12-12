@@ -1,0 +1,11 @@
+
+{
+  "manifest_version": 3,
+  "name": "SmartFit AI",
+  "version": "0.1.0",
+  "description": "AI-powered fashion shopping assistant",
+  "action": {
+    "default_title": "SmartFit AI",
+    "default_popup": "index.html"
+  }
+}
